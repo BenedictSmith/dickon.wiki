@@ -2,6 +2,8 @@
 
 Welcome to the Dickon project wiki!
 
+> **Why "Dickon"?** Learn about the project's namesake and how it relates to breaking down data silos in **[About the Name](About-the-Name)**.
+
 ## Documentation
 
 All technical documentation is maintained in the repository to ensure it stays in sync with the code:
